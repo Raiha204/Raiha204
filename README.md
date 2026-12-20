@@ -28,14 +28,9 @@
 
 ## About Me
 
-> **Full Stack Developer X AI Automation** based in **Davao, Philippines (UTC+8)** — building scalable business management platforms, multi-tenant desktop & API suites, modern web applications, and automated workflows for remote clients worldwide.
-
-| Area | Details |
-| :--- | :--- |
-| **Core Focus** | Multi-Tenant Desktop & REST API Systems (`C#`, `.NET`, `SQL Server`) & Full-Stack Web Apps (`Laravel`, `React`, `TypeScript`) |
-| **Automation & BI** | AI Workflow Automation, Executive Analytics Dashboards & Automated PDF Reporting |
-| **Credentials** | 5 Verified Certifications across **Certiport** (Databases, HTML & CSS) and **Sololearn** (C#, Generative AI) |
-| **Availability** | Open for remote, freelance, and project-based collaborations worldwide |
+<p align="center">
+  <img src="./assets/about-card.svg" width="99%" alt="About Carl Gilbuena — Full Stack Developer X AI Automation" />
+</p>
 
 ---
 
@@ -49,14 +44,32 @@
 
 ## Featured Projects
 
-| Project | Type | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[Salon Customer Relationship Management System](https://github.com/Raiha204/Salon-Customer-Relationship-Management-System)** | Desktop & API | `C#` `.NET 10` `ASP.NET Core` `WinForms` `SQL Server` `QuestPDF` | Multi-tenant 3NF database isolation, 4 role portals, live BI charts & PDF reports |
-| **[MAX Gym Integrated Management System](https://github.com/Raiha204/max_gym_maximum_fitness)** | Web App | `PHP` `Laravel` `Blade` `MySQL` `Tailwind` | Memberships, partial payments, check-ins, equipment maintenance & revenue reports |
-| **[NOLUNE E-commerce Store](https://github.com/Raiha204/nolune-ecommerce)** | Full-Stack | `Laravel` `React` `TypeScript` `Inertia.js` `MySQL` | Fashion storefront, transactional checkout, wishlist, tracking & admin panel |
-| **[Reading Habit Analytics](https://github.com/Raiha204/Reading_Analytic_Habit_App)** | Mobile App | `Flutter` `Dart` `Cloud Firestore` `Firebase Auth` | Daily streaks, reading timer, book goals, achievements & analytics |
-| **[Farm Supply Inventory System](https://github.com/Raiha204/Farm-Supply-Inventory-System)** | Web App | `PHP` `Laravel` `MySQL` `Tailwind` | Stock-in/stock-out tracking, low-stock alerts, suppliers & exportable reports |
-| **[Grocery Store POS System](https://github.com/Raiha204/POS-GROCERY-SYSTEM)** | Desktop App | `Python` `Tkinter` `MySQL` | Cashier checkout, discounts, inventory management & daily sales tracking |
+<p align="center">
+  <a href="https://github.com/Raiha204/Salon-Customer-Relationship-Management-System">
+    <img src="./assets/proj-salon-crm.svg" width="49%" alt="Salon CRM Management System" />
+  </a>
+  <a href="https://github.com/Raiha204/max_gym_maximum_fitness">
+    <img src="./assets/proj-max-gym.svg" width="49%" alt="MAX Gym Management System" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Raiha204/nolune-ecommerce">
+    <img src="./assets/proj-nolune.svg" width="49%" alt="NOLUNE E-Commerce Store" />
+  </a>
+  <a href="https://github.com/Raiha204/Reading_Analytic_Habit_App">
+    <img src="./assets/proj-reading-habit.svg" width="49%" alt="Reading Habit Analytics" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Raiha204/Farm-Supply-Inventory-System">
+    <img src="./assets/proj-farm-inventory.svg" width="49%" alt="Farm Supply Inventory System" />
+  </a>
+  <a href="https://github.com/Raiha204/POS-GROCERY-SYSTEM">
+    <img src="./assets/proj-grocery-pos.svg" width="49%" alt="Grocery Store POS System" />
+  </a>
+</p>
 
 ---
 
