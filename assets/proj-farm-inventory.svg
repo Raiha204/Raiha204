@@ -1,0 +1,51 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="412" height="178" viewBox="0 0 412 178" role="img" aria-label="Farm Supply Inventory System">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b14"/>
+      <stop offset="100%" stop-color="#0b172a"/>
+    </linearGradient>
+    <linearGradient id="pbeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="92%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060b14" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pclip"><rect x="1" y="1" width="410" height="176" rx="14"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes psweep {
+        0% { transform: translateX(-180px); }
+        100% { transform: translateX(480px); }
+      }
+      .pbeam-anim { animation: psweep 4.6s ease-in-out 2.8s infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#pclip)">
+    <rect x="0" y="0" width="412" height="178" rx="14" fill="url(#pbg)"/>
+    <rect x="0" y="0" width="412" height="178" fill="url(#pglow)"/>
+    <rect x="0" y="0" width="150" height="2.5" fill="url(#pbeam)" class="pbeam-anim"/>
+  </g>
+  <rect x="1" y="1" width="410" height="176" rx="14" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+
+  <text x="22" y="34" fill="#22d3ee" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">05 · WEB APPLICATION</text>
+  <rect x="334" y="18" width="56" height="22" rx="11" fill="#0c2542" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <text x="362" y="32.5" text-anchor="middle" fill="#e0f2fe" font-size="10" font-weight="600" class="mono">REPO &#x2197;</text>
+
+  <text x="22" y="68" fill="#f8fafc" font-size="18.5" font-weight="700" class="sans">Farm Supply Inventory System</text>
+  <text x="22" y="95" fill="#94a3b8" font-size="12.5" class="sans">Inventory control dashboard managing stock-in/stock-out</text>
+  <text x="22" y="114" fill="#94a3b8" font-size="12.5" class="sans">movements, low-stock alerts, suppliers & sales exports.</text>
+
+  <rect x="22" y="138" width="46" height="22" rx="6" fill="#0b223d" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="45" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">PHP</text>
+<rect x="75" y="138" width="67" height="22" rx="6" fill="#0b223d" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="108.5" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">Laravel</text>
+<rect x="149" y="138" width="53" height="22" rx="6" fill="#0b223d" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="175.5" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">MySQL</text>
+<rect x="209" y="138" width="74" height="22" rx="6" fill="#0b223d" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="246" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">Tailwind</text>
+
+</svg>

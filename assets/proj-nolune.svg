@@ -1,0 +1,53 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="412" height="178" viewBox="0 0 412 178" role="img" aria-label="NOLUNE E-Commerce Store">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b14"/>
+      <stop offset="100%" stop-color="#0b172a"/>
+    </linearGradient>
+    <linearGradient id="pbeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="92%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060b14" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pclip"><rect x="1" y="1" width="410" height="176" rx="14"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes psweep {
+        0% { transform: translateX(-180px); }
+        100% { transform: translateX(480px); }
+      }
+      .pbeam-anim { animation: psweep 4.6s ease-in-out 1.4s infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#pclip)">
+    <rect x="0" y="0" width="412" height="178" rx="14" fill="url(#pbg)"/>
+    <rect x="0" y="0" width="412" height="178" fill="url(#pglow)"/>
+    <rect x="0" y="0" width="150" height="2.5" fill="url(#pbeam)" class="pbeam-anim"/>
+  </g>
+  <rect x="1" y="1" width="410" height="176" rx="14" fill="none" stroke="#1e3a5f" stroke-width="1.4"/>
+
+  <text x="22" y="34" fill="#60a5fa" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">03 · FULL-STACK STORE</text>
+  <rect x="334" y="18" width="56" height="22" rx="11" fill="#0c2542" stroke="#60a5fa" stroke-opacity="0.5"/>
+  <text x="362" y="32.5" text-anchor="middle" fill="#e0f2fe" font-size="10" font-weight="600" class="mono">REPO &#x2197;</text>
+
+  <text x="22" y="68" fill="#f8fafc" font-size="18.5" font-weight="700" class="sans">NOLUNE E-Commerce Store</text>
+  <text x="22" y="95" fill="#94a3b8" font-size="12.5" class="sans">Modern fashion storefront featuring catalog filters, cart,</text>
+  <text x="22" y="114" fill="#94a3b8" font-size="12.5" class="sans">transactional checkout, order tracking & admin dashboard.</text>
+
+  <rect x="22" y="138" width="67" height="22" rx="6" fill="#0b223d" stroke="#60a5fa" stroke-opacity="0.45"/>
+  <text x="55.5" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">Laravel</text>
+<rect x="96" y="138" width="53" height="22" rx="6" fill="#0b223d" stroke="#60a5fa" stroke-opacity="0.45"/>
+  <text x="122.5" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">React</text>
+<rect x="156" y="138" width="88" height="22" rx="6" fill="#0b223d" stroke="#60a5fa" stroke-opacity="0.45"/>
+  <text x="200" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">TypeScript</text>
+<rect x="251" y="138" width="88" height="22" rx="6" fill="#0b223d" stroke="#60a5fa" stroke-opacity="0.45"/>
+  <text x="295" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">Inertia.js</text>
+<rect x="346" y="138" width="53" height="22" rx="6" fill="#0b223d" stroke="#60a5fa" stroke-opacity="0.45"/>
+  <text x="372.5" y="152.5" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">MySQL</text>
+
+</svg>
