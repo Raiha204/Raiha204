@@ -63,20 +63,19 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=Raiha204&show_icons=true&bg_color=060a12&title_color=38bdf8&icon_color=22d3ee&text_color=e2e8f0&border_color=1e3a5f&border_radius=10&hide_border=false" alt="Raiha204 GitHub Stats" />
-  &nbsp;
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raiha204&layout=compact&bg_color=060a12&title_color=38bdf8&text_color=e2e8f0&border_color=1e3a5f&border_radius=10&hide_border=false" alt="Raiha204 Top Languages" />
+  <img width="51.5%" align="top" src="https://github-readme-stats.vercel.app/api?username=Raiha204&show_icons=true&card_width=450&bg_color=060a12&title_color=38bdf8&icon_color=22d3ee&text_color=e2e8f0&border_color=1e3a5f&border_radius=10&hide_border=false" alt="Raiha204 GitHub Stats" />
+  <img width="46.5%" align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raiha204&layout=compact&langs_count=6&card_width=355&bg_color=060a12&title_color=38bdf8&text_color=e2e8f0&border_color=1e3a5f&border_radius=10&hide_border=false" alt="Raiha204 Top Languages" />
 </p>
 
 <p align="center">
-  <img width="748" src="https://streak-stats.demolab.com/?user=Raiha204&background=060a12&border=1e3a5f&border_radius=10&ring=38bdf8&fire=22d3ee&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="Raiha204 GitHub Streak" />
+  <img width="99%" src="https://streak-stats.demolab.com/?user=Raiha204&background=060a12&border=1e3a5f&border_radius=10&ring=38bdf8&fire=22d3ee&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="Raiha204 GitHub Streak" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raiha204/Raiha204/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Raiha204/Raiha204/output/github-contribution-grid-snake.svg" />
-    <img width="748" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Raiha204/Raiha204/output/github-contribution-grid-snake-dark.svg" />
+    <img width="99%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Raiha204/Raiha204/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
 
